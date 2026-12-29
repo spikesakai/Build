@@ -2,6 +2,16 @@
   "version": 5,
   "rules": [
     {
+      "domain": [
+        "zrcdy.dpdns.org",
+        "yy.zddyr.top",
+        "yy.kxwa.top",
+        "api.chksz.com",
+        "anhe-player.loc.cc",
+        "m-api.ceseet.me",
+        "api.byfuns.top",
+        "api.07310319.xyz"
+      ],
       "domain_suffix": [
         "bikonoo.com",
         "haitangw.cc",
@@ -22,7 +32,21 @@
         "emosstore.sbs",
         "mhkami.com",
         "yydsmh.com",
-        "2cycomic.com"
+        "2cycomic.com",
+        "techuouo.com",
+        "gdstudio.xyz",
+        "bugpk.com",
+        "jiexiang.org",
+        "catxiaolan.top",
+        "s0.icu",
+        "sayqz.com",
+        "hhlqilongzhu.cn",
+        "qijieya.cn",
+        "xingzhige.com",
+        "liumingye.cn",
+        "vkeys.cn",
+        "toubiec.cn",
+        "cenguigui.cn"
       ]
     }
   ]
